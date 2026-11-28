@@ -247,6 +247,10 @@ form are built; test them with a real client's templates.
 - [ ] Mailbox-level (IMAP) connection for clients not on Gmail/Outlook, saving drafts
   into any mailbox.
 - [ ] Outlook add-in.
+- [ ] Desktop helper (Electron) only if needed: for a client whose TMS is a desktop program
+  with no API/import (local files, folder watching, filling the TMS form), or for
+  reliable Viber Desktop use. For other-mailbox clients prefer a web app on our server.
+  Costs: separate install and updates, Windows code-signing certificate, more support.
 - [ ] White-label copy of the add-on per big customer, if they want their own name and
   icon in Gmail's side panel too (not just inside the sidebar).
 - [ ] Create the transport file in the TMS with documents attached, depending on what
