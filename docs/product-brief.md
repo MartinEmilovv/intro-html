@@ -190,6 +190,20 @@ form are built; test them with a real client's templates.
   from their TMS).
 - [ ] Payment terms, offer validity, acknowledgment wording, branding.
 
+**Deployment path**
+- [ ] Stage 0 (before anyone else uses it): API key on our own server (add-on -> server
+  -> Claude, usage per client, switch-off); own Google Cloud project for the add-on
+  (name, logo, support email, OAuth consent screen); website with privacy policy and
+  terms; GDPR DPA; narrow permissions where possible.
+- [ ] Stage 1 (pilot, 2–3 forwarders): versioned deployment from the Cloud project, pilots
+  added as OAuth test users (up to 100, "unverified app" warning); each pilot sets up
+  their workspace and imports their заявка templates; updates by publishing new versions.
+- [ ] Stage 2 (launch, once pilots would pay): Google OAuth verification (website, privacy
+  policy, demo video per permission) and the yearly third-party security assessment for
+  restricted Gmail scopes (check current requirements and cost); then a public or
+  unlisted Google Workspace Marketplace listing (admins can install company-wide).
+- Outlook: separate Microsoft AppSource listing and review, later.
+
 **Before selling to clients**
 - [ ] Move the Anthropic API key to a small server of ours: the add-on calls our server,
   only the server calls Claude. Never ship the key inside a client's copy of the script.
